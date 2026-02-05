@@ -1,23 +1,29 @@
-# Employee Attrition Prediction using Machine Learning
+# Employee Attrition Prediction
 
-## Project Overview
-This project predicts whether an employee will leave the company based on HR analytics data.
+This project predicts whether an employee is likely to leave the company using Machine Learning.
 
-## Dataset Source
-IBM HR Analytics Dataset from Kaggle:
-https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset
+## Dataset
+The dataset contains employee-related information such as age, salary, job role, experience, and attrition status.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
 
 ## Model Used
-Random Forest Classifier
+- Random Forest Classifier
 
-## Evaluation Metrics
-- Accuracy Score
-- Confusion Matrix
-- Classification Report
+## Accuracy
+The model achieved approximately 87% accuracy on the test dataset.
 
-## Steps to Run
-1. Install dependencies:
-   pip install pandas numpy matplotlib seaborn scikit-learn
+## Files in Project
+- Employee_Attrition.ipynb : Jupyter Notebook with complete code and output
+- employee_attrition.py : Python script version of the project
+- employee_attrition.csv : Dataset
+- employee_attrition_model.pkl : Trained machine learning model
+- README.md : Project documentation
 
-2. Run the project:
-   python employee_attrition.py
+## Conclusion
+This project helps HR teams identify employees at risk of leaving, enabling better retention strategies.
